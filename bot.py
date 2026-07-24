@@ -31,12 +31,17 @@ dp = Dispatcher(bot, storage=storage)
 logging.basicConfig(level=logging.INFO)
 
 # BOT INFO
-loop = asyncio.get_event_loop()
+# BOT INFO
+loop = asyncio.new_event_loop()
+asyncio.set_event_loop(loop)
 
 bot_info = loop.run_until_complete(bot.get_me())
+
 BOT_USERNAME = bot_info.username
 BOT_NAME = bot_info.first_name
 BOT_ID = bot_info.id
+
+loop.close()
 
 # USE YOUR ROTATING PROXY API IN DICT FORMAT http://user:pass@providerhost:port
 proxies = {
