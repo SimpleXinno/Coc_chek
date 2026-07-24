@@ -4,8 +4,18 @@ A telegram bot to check credit cards. written in py.
 make sure to update proxies!!
 
 
-## Click below deploy button to host it on heroku.
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
+## 🚀 Deployment Methods
+
+</div>
+
+### ☁️ Deploy on Heroku
+
+<div align="center">
+
+[![Deploy On Heroku](https://img.shields.io/badge/Deploy%20To%20Heroku-6366f1?style=for-the-badge&logo=heroku&logoColor=white)](https://dashboard.heroku.com/new?template=https://github.com/SimpleXinno/Coc_chek.git)
+
+</div>
+
 
 ## Deploy on Okteto
 
